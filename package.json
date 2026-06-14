@@ -1,0 +1,15 @@
+{
+  "name": "xharness-team-mcp",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "X Harness Team Edition MCP Server",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "xharness-team-mcp": "./index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  }
+}
